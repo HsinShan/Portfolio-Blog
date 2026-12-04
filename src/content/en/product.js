@@ -16,13 +16,13 @@ const PRODUCT = {
   },
   stats: [
     // outcomes / insights only (contract #11); event and test counts stay in the text
-    { value: "2,300+", label: "Active Users" },
+    { value: "2,950+", label: "Active Users" },
     { value: "10.0%\u00a0\u2060→ 15.4%", label: "Activation Rate (Promo Days)" },
     { value: "87%", label: "Uploaders Who Kept the Extracted Colors" },
     { value: "12 vs 3", label: "Rename Only vs Brand Only (Users)" },
   ],
   // shown under the stat cards; date range the stats cover
-  statsPeriod: "Active users 2026/08/25 ~ 2026/11/04; activation compared 08/24–08/27 vs 10/13–10/15; swatch edits 10/19–11/30",
+  statsPeriod: "Active users 2026/08/25 ~ 2026/11/30; activation compared 08/24–08/27 vs 10/13–10/15; swatch edits 10/19–11/30",
   sections: [
     {
       heading: "Core Features",
@@ -31,7 +31,7 @@ const PRODUCT = {
         "Raised the canvas limit from 480 to 1,600px and used a dynamic sampling stride to keep about 30K pixels: colors no longer wash out, at the same compute cost",
         "Filters out overly dark and bright pixels first; if fewer than 20% of pixels remain, it falls back to unfiltered so pure white or black yarn isn't dropped",
         "Uses farthest-first initialization so the same photo always gives the same result",
-        "87% of uploaders (82/94) added the extracted colors straight to their swatches",
+        "87% of uploaders (82/94) added the extracted colors straight to their swatches; 64% (60/94) completed the core upload → add swatch → generate palette flow",
       ],
     },
     {
