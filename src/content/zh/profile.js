@@ -2,12 +2,12 @@
 
 const PROFILE = {
   name: "Shirley Hsieh",
-  headline: "數據分析師｜產品分析・行銷分析",
+  headline: "數據分析師｜產品分析・行銷分析・指標體系・AI 協作開發",
   // no sentence-final punctuation in the hero block (intro + explore)
   intro: [
     "3+ 年數據分析經驗，另有 1 年前端開發經驗",
     "涵蓋產品分析（跟單交易產品）與行銷分析（線上教育），專長指標定義、漏斗分析與顧客旅程分析",
-    "以 Claude Code 獨立開發並上線網頁工具，完成從埋點規劃到依漏斗分析改版的完整流程",
+    "以 Claude Code 獨立開發並上線網頁工具，完成從埋點規劃到依數據決定改版的完整流程",
   ],
   explore: {
     // featured card: label / period / title / lead come from PRODUCT (product.js)

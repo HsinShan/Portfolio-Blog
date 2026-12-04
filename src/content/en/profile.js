@@ -2,12 +2,12 @@
 
 const PROFILE = {
   name: "Shirley Hsieh",
-  headline: "Data Analyst | Product & Marketing Analytics",
+  headline: "Data Analyst | Product & Marketing Analytics · Metric Frameworks · AI-Assisted Development",
   // no sentence-final punctuation in the hero block (intro + explore)
   intro: [
     "Data Analyst with 3+ years of experience and 1 year in front-end development",
     "Product analytics for copy-trading products and marketing analytics for online education, focused on metric definition, funnel analysis, and customer journey analysis",
-    "Built and launched a web tool with Claude Code, from tracking plan to funnel-driven iteration",
+    "Built and launched a web tool with Claude Code, from tracking plan to data-driven iteration",
   ],
   explore: {
     // featured card: label / period / title / lead come from PRODUCT (product.js)

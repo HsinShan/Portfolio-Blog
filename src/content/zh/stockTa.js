@@ -17,7 +17,7 @@ const STOCK_TA = {
     ],
     description: [
       "整合技術面、籌碼面、基本面與新聞，開市日 07:00／09:05 自動寄出盤後分析與開盤快報",
-      "雲端 IP 被資料源封鎖、無法寄信：以 Google Apps Script 作為代理層解決",
+      "雲端直連資料源與寄信失敗（研判是共用 IP 被擋）：以 Google Apps Script 作為代理層解決",
       "每版依任務契約開發，通過 pytest 與 Code Review、雲端驗收後才上線",
     ],
   },
@@ -90,7 +90,7 @@ const STOCK_TA = {
   // main diagram: system data flow, 4 stages left → right (stacked top → bottom on phones)
   flow: {
     title: "系統資料流",
-    caption: "雲端共用 IP 會被資料源封鎖，資料擷取與寄信統一經 Google Apps Script 代理層",
+    caption: "雲端直連資料源常失敗（研判是共用 IP 被擋），資料擷取與寄信統一經 Google Apps Script 代理層",
     stages: [
       {
         title: "觸發",
@@ -146,10 +146,10 @@ const STOCK_TA = {
     rows: [
       { version: "v3.1–v3.2", date: "11-06～11-10", what: "排程推送、手機版版面、成本規則；短線 K 線判讀、開盤快報", why: "報告要能直接拿來決定操作，長線燈號和短線偏向分開說" },
       { version: "v3.3–v3.5", date: "11-10", what: "快報改「行動＋價格區間」；盤後改 07:00 寄、標題用資料日期", why: "早上寄前一天的資料，不能每天誤報「資料未公布」" },
-      { version: "v3.6–v3.8", date: "11-10", what: "雲端排程上線、新聞白名單；被證交所封鎖的重試與備援", why: "雲端共用 IP 會被間歇封鎖；新聞內容可能夾帶指令" },
+      { version: "v3.6–v3.8", date: "11-10", what: "雲端排程上線、新聞白名單；證交所連線失敗的重試與備援", why: "雲端直連證交所間歇失敗（研判是共用 IP 被擋）；新聞內容可能夾帶指令" },
       { version: "v4.0", date: "11-11", what: "任務契約精簡", why: "契約超過自動注入的 4,000 字上限，後半段規則失效" },
-      { version: "v4.1–v4.3", date: "11-11", what: "寄信改經 Apps Script；資料源改 FinMind", why: "雲端只放行 HTTPS，SMTP 不通；證交所當天觸發 3 次全被擋" },
-      { version: "v4.4", date: "11-11", what: "FinMind 經 Apps Script 代抓", why: "雲端共用 IP 呼叫 FinMind 也被擋（402），Google IP 實測 10 次全過" },
+      { version: "v4.1–v4.3", date: "11-11", what: "寄信改經 Apps Script；資料源改 FinMind", why: "雲端只放行 HTTPS，SMTP 不通；證交所當天觸發 3 次全失敗" },
+      { version: "v4.4", date: "11-11", what: "FinMind 經 Apps Script 代抓", why: "雲端呼叫 FinMind 也失敗（402），改從 Google IP 實測 10 次全過" },
       { version: "v4.5", date: "11-12", what: "開盤即時報價經 Apps Script 代抓 MIS", why: "雲端連 MIS 失敗，備援報價延遲約 20 分鐘，09:05 用不上" },
       { version: "v4.6", date: "11-12", what: "快報卡片改版、ETF 低點進場訊號", why: "手機上先看到開盤價、現價和成本報酬" },
       { version: "v4.7", date: "11-12", what: "基本面否決加碼（獨立資料 repo）", why: "技術面綠燈但營收連續衰退時，不該給加碼" },
