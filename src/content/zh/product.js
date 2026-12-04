@@ -19,7 +19,6 @@ const PRODUCT = {
     { value: "2,950+", label: "活躍使用者" },
     { value: "10.0%\u00a0\u2060→ 15.4%", label: "進站啟用率（推廣日）" },
     { value: "87%", label: "上傳者直接採用抽色結果" },
-    { value: "12 vs 3", label: "只改名 vs 只補品牌（人）" },
   ],
   // shown under the stat cards; date range the stats cover
   statsPeriod: "活躍使用者 2026/08/25 ~ 2026/11/30；啟用率比較 08/24–08/27 vs 10/13–10/15；色票行為 10/19–11/30",

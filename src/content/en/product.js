@@ -19,7 +19,6 @@ const PRODUCT = {
     { value: "2,950+", label: "Active Users" },
     { value: "10.0%\u00a0\u2060→ 15.4%", label: "Activation Rate (Promo Days)" },
     { value: "87%", label: "Uploaders Who Kept the Extracted Colors" },
-    { value: "12 vs 3", label: "Rename Only vs Brand Only (Users)" },
   ],
   // shown under the stat cards; date range the stats cover
   statsPeriod: "Active users 2026/08/25 ~ 2026/11/30; activation compared 08/24–08/27 vs 10/13–10/15; swatch edits 10/19–11/30",
