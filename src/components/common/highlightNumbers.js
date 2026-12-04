@@ -1,6 +1,6 @@
 import React from "react";
 
-// Numbers worth a glance in résumé bullets: 2,300+ / 16% / -28% / 160+ / 0.3%.
+// Numbers worth a glance in résumé bullets: 2,300+ / 15.4% / -10% / 160+ / 0.3%.
 // Skips digits glued to letters (GA4, P&L-style codes) and list markers ("1. ").
 // No lookbehind on purpose: Safari < 16.4 can't parse it and the whole bundle
 // would fail, so the "not preceded by a letter/digit/dot" check is done in code.
