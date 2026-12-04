@@ -74,12 +74,6 @@ const EXPERIENCE = [
     period: "2025.06-2026.02",
     color: "blue",
     title: "Data Analyst | Hytech",
-    // stat cards under the title; every value also appears in a bullet below
-    stats: [
-      { value: "160+", label: "Analysis Requests" },
-      { value: "15+", label: "Stakeholders Served" },
-      { value: "65%", label: "Ad-Hoc Pulls Turned into Dashboard Metrics" },
-    ],
     blocks: [
       "Product analytics for copy-trading products, partnering with PMs and engineers on metrics, reporting, and product decisions.",
       { heading: "Metric Framework & BI Dashboards" },
