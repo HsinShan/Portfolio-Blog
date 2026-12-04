@@ -68,12 +68,6 @@ const EXPERIENCE = [
     period: "2025.06-2026.02",
     color: "blue",
     title: "數據分析師｜海科科技",
-    // stat cards under the title; every value also appears in a bullet below
-    stats: [
-      { value: "160+", label: "分析需求" },
-      { value: "15+", label: "需求方對接" },
-      { value: "65%", label: "一次性提數轉為 Dashboard 指標" },
-    ],
     blocks: [
       "負責跟單產品數據分析，與 PM、RD 協作指標設計、報表建置與產品決策。",
       { heading: "跟單指標定義與 BI Dashboard" },

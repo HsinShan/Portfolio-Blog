@@ -27,7 +27,7 @@ const PRODUCT = {
       heading: "Core Features",
       items: [
         "Clusters colors with k-means in the Lab color space, separating an object's base color from highlights and shadows",
-        "Raised the canvas limit from 480 to 1,600px and used a dynamic sampling stride to keep about 30K pixels: colors no longer wash out, at the same compute cost",
+        "Raised the canvas limit from 480 to 1600px and used a dynamic sampling stride to keep about 30K pixels: colors no longer wash out, at the same compute cost",
         "Filters out overly dark and bright pixels first; if fewer than 20% of pixels remain, it falls back to unfiltered so pure white or black yarn isn't dropped",
         "Uses farthest-first initialization so the same photo always gives the same result",
         "87% of uploaders (82/94) added the extracted colors straight to their swatches; 64% (60/94) completed the core upload → add swatch → generate palette flow",
